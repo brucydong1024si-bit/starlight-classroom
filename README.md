@@ -1,6 +1,6 @@
 # 星点 · Starlight Classroom & Lottery
 
-**V1.0.1** · 离线可用的课堂点名与抽奖工具，只有一个 HTML 文件，无需安装和登录。
+**V1.0.2** · 离线可用的课堂点名与抽奖工具，只有一个 HTML 文件，无需安装和登录。
 
 *An offline, single-file tool with two independent modules: a classroom roll-call system (3D name planet, groups, scoring) and a lottery system for company events (multiple prizes, batch draws, Excel import/export). The interface is in Chinese.*
 
@@ -11,7 +11,7 @@
 | 系统 | 适合 | 主要功能 |
 | --- | --- | --- |
 | **课堂点名系统** | 学校课堂、培训 | 随机点名、分组、加分、积分导出 |
-| **抽奖系统**（V1.0.1 新增） | 公司年会、单位活动 | 多奖项、多人同时抽取、作废补抽、中奖名单导出 |
+| **抽奖系统** | 公司年会、单位活动 | 名单墙与 3D 名单球、多奖项、多人同时抽取、作废补抽、中奖名单导出 |
 
 两个系统相互独立：名单、规则和记录分别保存，互不影响。
 
@@ -50,7 +50,22 @@
 
 ## 抽奖系统
 
-![抽奖界面](preview-lottery.png)
+![开场名单墙](preview-lottery.png)
+
+| 抽取中（科技青配色） | 揭晓（红金配色） |
+| --- | --- |
+| ![抽取中](preview-lottery-draw.png) | ![揭晓](preview-lottery-win.png) |
+
+**V1.0.2 新增：**
+
+- **开场名单墙**：发亮的名牌拼出年份等数字，点击“进入抽奖”后飞散并组成 3D 名单球
+- 中奖名牌从球上飞出、落定后变为金色
+- **奖品图片**：显示在奖项列表、抽奖画面和中奖卡片上
+- **本轮重抽**：确认后作废刚才的整轮结果并重新抽取，作废记录保留
+- **背景音乐**：播放自己选择的音乐文件
+- 红金、科技青两种配色；抽奖页可直接导出中奖名单
+
+**全部功能：**
 
 - 自定义活动名称、奖项、奖品和名额，最多 50 个奖项
 - 导入最多 5000 人的 Excel 名单，或直接按号码抽奖
@@ -95,7 +110,7 @@
 
 设计最低要求：Chromium 57 或 Firefox 98。
 
-实测情况（均在 Windows 11 上，2026-12-25，V1.0.1）：**真实的 Firefox 115 和 Chromium 57** 通过了两个系统的完整流程测试，包括名单导入、点名与抽奖、舞台模式与全屏、Excel 导出、刷新保存；Edge 159 通过了抽奖系统的流程测试（未验证全屏）。Chromium 57 的点名揭晓没有旋转金光，其他功能正常。IE11 内核会显示更换浏览器的提示。**尚未在真实的 Windows 7、Windows 10、360、QQ 或搜狗浏览器上测试**，声音也未经人工试听。欢迎反馈结果。
+实测情况（均在 Windows 11 上，2026-12-30，V1.0.2）：**真实的 Firefox 115 和 Chromium 57** 通过了两个系统的完整流程测试，包括名单导入、点名与抽奖、舞台模式与全屏、Excel 导出、刷新保存，以及 V1.0.2 新增的名单墙、奖品图片、本轮重抽、背景音乐和配色切换；Edge 159 通过了抽奖系统的流程测试（未验证全屏）。Chromium 57 的点名揭晓没有旋转金光，其他功能正常。IE11 内核会显示更换浏览器的提示。**尚未在真实的 Windows 7、Windows 10、360、QQ 或搜狗浏览器上测试**，声音也未经人工试听。欢迎反馈结果。
 
 ## 参与交流
 
@@ -108,7 +123,7 @@
 | 项目 | 星标 | 许可 | 参考的思路 |
 | --- | --- | --- | --- |
 | [buuing/lucky-canvas](https://github.com/buuing/lucky-canvas) | 8769 | Apache-2.0 | 了解大转盘、九宫格等形式，本版未采用 |
-| [moshang-ax/lottery](https://github.com/moshang-ax/lottery) | 4601 | MIT | 名单球体、缺席重抽、刷新不丢数据、追加奖项 |
+| [moshang-ax/lottery](https://github.com/moshang-ax/lottery) | 4601 | MIT | 名单球体、开场名单墙、中奖名牌飞出、整轮重抽、奖品图片、背景音乐、缺席重抽、刷新不丢数据、追加奖项 |
 | [LOG1997/log-lottery](https://github.com/LOG1997/log-lottery) | 3458 | MIT | 奖项配置、全员参与、本地保存、不支持内定 |
 | [vitozyf/lucky-draw](https://github.com/vitozyf/lucky-draw) | 2165 | MIT | 按号码抽奖、自选每次抽取人数 |
 | [fouber/lottery](https://github.com/fouber/lottery) | 1624 | 未声明 | 仅阅读说明，未使用任何内容 |
